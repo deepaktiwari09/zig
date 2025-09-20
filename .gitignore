@@ -1,0 +1,73 @@
+# Zig build artifacts
+zig-out/
+zig-cache/
+
+# Build outputs
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Test outputs
+test-results/
+coverage/
+
+# Package manager
+node_modules/
+.npm/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Custom build directories
+build/
+dist/
+target/
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# Runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Documentation build
+docs/_build/
+site/
+
+# Local development
+local/
+scratch/
